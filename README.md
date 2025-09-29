@@ -6,9 +6,14 @@ A collection of reusable Cypress utilities for **UI, mouse, touch, network, and 
 
 ## 📂 Installation
 
-Clone or copy this repo into your project:
+Install via npm:
+```bash
+npm install cypress-utils
 ```
-cypress-utils/
+
+Or with yarn:
+```bash
+yarn add cypress-utils
 ```
 
 Then import what you need:
@@ -37,7 +42,6 @@ holdPress("#button", 2000);
 
 ### 📱 Touch
 ```javascript
-swipe(".carousel", "left");
 longPress("#card", 3000);
 ```
 
@@ -62,3 +66,14 @@ shouldNotExist(".loading");
 - Easy to import and extend  
 - Compatible with any Cypress project  
 - Community-friendly structure  
+
+---
+
+## 🤝 Contributing
+Contributions, issues, and feature requests are welcome!  
+Feel free to fork this repo and submit a PR.
+
+---
+
+## 📜 License
+This project is licensed under the MIT License.

@@ -1,0 +1,23 @@
+{
+  "name": "cypress-helpers-vois",
+  "version": "1.0.0",
+  "description": "Reusable Cypress utility functions for UI, Mouse, Touch, Network, and Assertions",
+  "main": "src/index.js",
+  "keywords": [
+    "cypress",
+    "testing",
+    "automation",
+    "qa",
+    "ui-utils"
+  ],
+  "author": "Bassel",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BasselZeidan80/Cypress-Utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BasselZeidan80/cypress-utils/issues"
+  },
+  "homepage": "https://github.com/BasselZeidan80/cypress-utils#readme"
+}
